@@ -1,0 +1,40 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "ollama/gemma4:26b-16k",
+  "provider": {
+    "ollama": {
+      "models": {
+        "gemma4:26b-16k": {
+          "_launch": true,
+          "name": "gemma4:26b (16k ctx)",
+          "tools": true
+        },
+        "gemma4:26b-24k": {
+          "_launch": true,
+          "name": "gemma4:26b (24k ctx)",
+          "tools": true
+        },
+        "qwen3-coder:30b-32k": {
+          "_launch": true,
+          "name": "qwen3-coder:30b (32k ctx)",
+          "tools": true
+        },
+        "qwen3-coder:30b-64k": {
+          "_launch": true,
+          "name": "qwen3-coder:30b (64k ctx)",
+          "tools": true
+        },
+        "devstral-small-2:32k": {
+          "_launch": true,
+          "name": "devstral-small-2 (32k ctx)",
+          "tools": true
+        }
+      },
+      "name": "Ollama",
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "http://localhost:11434/v1"
+      }
+    }
+  }
+}
